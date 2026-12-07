@@ -61,3 +61,43 @@ h3 {
   outline: 3px solid var(--focus);
   outline-offset: 3px;
 }
+
+.brand-text {
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  font-weight: 800;
+}
+
+.menu-toggle {
+  list-style: none;
+}
+
+.menu-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0.75rem;
+  border-radius: 9999px;
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  background-color: var(--tint);
+  color: var(--accent);
+}
+
+.nav-link:active {
+  background-color: var(--line);
+}
+
+.nav-link[aria-current="page"] {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}

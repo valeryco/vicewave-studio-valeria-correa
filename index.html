@@ -8,11 +8,44 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
-    <script src="[https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4](https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4)"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.18"></script>
     <link rel="stylesheet" href="../css/site.css">
 </head>
 <body>
-    
+    <header class="relative z-10 border-b border-(--line) bg-(--surface)">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 md:px-6">
+
+      <a href="index.html" class="flex min-h-11 items-center gap-3 rounded-lg">
+        <span class="brand-text grid size-10 place-items-center rounded-xl bg-(--text) text-2xl text-(--bg)" aria-hidden="true">W</span>
+        <span class="brand-text text-xl leading-none">ViceWave Studio</span>
+      </a>
+
+      <nav aria-label="Principal">
+
+        <details class="group relative md:hidden">
+          <summary class="menu-toggle flex min-h-11 cursor-pointer items-center gap-2 rounded-full border border-(--control) px-4 font-semibold text-(--text) hover:bg-(--tint) active:bg-(--line)">
+            Menú
+            <span class="inline-block transition-transform group-open:rotate-180" aria-hidden="true">▾</span>
+          </summary>
+          <ul class="absolute right-0 mt-2 w-56 rounded-2xl border border-(--line) bg-(--surface) p-2 shadow-lg">
+            <li><a class="nav-link w-full" href="index.html" aria-current="page">Inicio</a></li>
+            <li><a class="nav-link w-full" href="servicios.html">Servicios</a></li>
+            <li><a class="nav-link w-full" href="contacto.html">Contacto</a></li>
+          </ul>
+        </details>
+
+        <ul class="hidden items-center gap-2 md:flex">
+          <li><a class="nav-link" href="index.html" aria-current="page">Inicio</a></li>
+          <li><a class="nav-link" href="servicios.html">Servicios</a></li>
+          <li><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+
+      </nav>
+    </div>
+  </header>
+
+  <main>
+  </main>
 
 </body>
 
