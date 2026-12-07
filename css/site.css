@@ -180,3 +180,51 @@ h3 {
   line-height: 1;
   color: var(--accent);
 }
+
+.cover-ocean {
+  background-image: linear-gradient(135deg, #1b2a6b 0%, #37297a 55%, #5b2363 100%);
+}
+
+.cover-ocean-word {
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  font-weight: 800;
+  font-size: 2.25rem;
+  letter-spacing: 0.04em;
+  line-height: 0.95;
+  color: #fff6ee;
+}
+
+.cover-bahia {
+  background-image: repeating-linear-gradient(
+    90deg,
+    #f9e7aa 0px,
+    #f9e7aa 12px,
+    #f3d88e 12px,
+    #f3d88e 24px
+  );
+  position: relative;
+}
+
+.cover-bahia-word {
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: 2.15rem;
+  line-height: 1.05;
+  color: #27192c;
+}
+
+.cover-coast {
+  background-image: linear-gradient(135deg, #4f1437 0%, #8c1d4b 60%, #b82952 100%);
+}
+
+.cover-coast-word {
+  display: inline-block;
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  font-weight: 800;
+  font-size: 2.25rem;
+  letter-spacing: 0.03em;
+  line-height: 0.95;
+  color: #fbe59c;
+  transform: rotate(-3deg);
+}
